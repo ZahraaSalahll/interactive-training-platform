@@ -1,0 +1,128 @@
+<style>
+:root {
+    --key-size: 50px;
+    --key-gap: 6px;
+    --key-bg: #484b59ff;
+    --key-border: #1c1d24ff;
+    --text-color: #f8f9fbff;
+}
+
+#keyboard-container {
+    position: relative;
+    margin-top: -20px;
+    display: flex;
+    justify-content: center; 
+}
+
+.keyboard {
+    transform: scale(0.8);
+    display: flex;
+    flex-direction: column;
+    gap: var(--key-gap);
+    padding: var(--key-gap);
+    background-color: #242630ff;
+    justify-content: center;
+    align-items: center;
+    width: auto; 
+    border-radius: 10px;
+}
+
+.k-row {
+    display: flex;
+    justify-content: center;
+    gap: var(--key-gap);
+}
+
+.k-key {
+    height: 55px;
+    width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--key-bg);
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    user-select: none;
+    transition: all 0.1s ease-in-out;
+}
+
+.k-key[data-key="Backspace"] { width: 100px; }
+.k-key[data-key="Tab"] { width: 100px; }
+.k-key[data-key="CapsLock"] { width: 110px; }
+.k-key[data-key="Enter"] { width: 110px; }
+.k-key[data-key="ShiftLeft"] { width: 140px; }
+.k-key[data-key="ShiftRight"] { width: 140px; }
+.k-key[data-key="Space"] { width: 890px; }
+</style>
+
+
+<div id="keyboard-container">
+    <div class="keyboard">
+        <div class="k-row">
+            <div class="k-key" data-key="Backquote">~ `</div>
+            <div class="k-key" data-key="Digit1">! 1</div>
+            <div class="k-key" data-key="Digit2">@ 2</div>
+            <div class="k-key" data-key="Digit3"># 3</div>
+            <div class="k-key" data-key="Digit4">$ 4</div>
+            <div class="k-key" data-key="Digit5">% 5</div>
+            <div class="k-key" data-key="Digit6">^ 6</div>
+            <div class="k-key" data-key="Digit7">& 7</div>
+            <div class="k-key" data-key="Digit8">* 8</div>
+            <div class="k-key" data-key="Digit9">( 9</div>
+            <div class="k-key" data-key="Digit0">) 0</div>
+            <div class="k-key" data-key="Minus">_ -</div>
+            <div class="k-key" data-key="Equal">+ =</div>
+            <div class="k-key" data-key="Backspace">Backspace</div>
+        </div>
+        <div class="k-row">
+            <div class="k-key" data-key="Tab">Tab</div>
+            <div class="k-key" data-key="KeyQ">ض</div>
+            <div class="k-key" data-key="KeyW">ص</div>
+            <div class="k-key" data-key="KeyE">ث</div>
+            <div class="k-key" data-key="KeyR">ق</div>
+            <div class="k-key" data-key="KeyT">ف</div>
+            <div class="k-key" data-key="KeyY">غ</div>
+            <div class="k-key" data-key="KeyU">ع</div>
+            <div class="k-key" data-key="KeyI">ه</div>
+            <div class="k-key" data-key="KeyO">خ</div>
+            <div class="k-key" data-key="KeyP">ح</div>
+            <div class="k-key" data-key="BracketLeft">ج</div>
+            <div class="k-key" data-key="BracketRight">د</div>
+            <div class="k-key" data-key="Backslash">\</div>
+        </div>
+        <div class="k-row">
+            <div class="k-key" data-key="CapsLock">CapsLock</div>
+            <div class="k-key" data-key="KeyA">ش</div>
+            <div class="k-key" data-key="KeyS">س</div>
+            <div class="k-key" data-key="KeyD">ي</div>
+            <div class="k-key" data-key="KeyF">ب</div>
+            <div class="k-key" data-key="KeyG">ل</div>
+            <div class="k-key" data-key="KeyH">ا</div>
+            <div class="k-key" data-key="KeyJ">ت</div>
+            <div class="k-key" data-key="KeyK">ن</div>
+            <div class="k-key" data-key="KeyL">م</div>
+            <div class="k-key" data-key="Semicolon">ك</div>
+            <div class="k-key" data-key="Quote">ط</div>
+            <div class="k-key" data-key="Enter">Enter</div>
+        </div>
+        <div class="k-row">
+            <div class="k-key" data-key="ShiftLeft">Shift</div>
+            <div class="k-key" data-key="KeyZ">ئ</div>
+            <div class="k-key" data-key="KeyX">ء</div>
+<div class="k-key" data-key="KeyC">ؤ</div>
+            <div class="k-key" data-key="KeyV">ر</div>
+            <div class="k-key" data-key="KeyB">لا</div>
+            <div class="k-key" data-key="KeyN">ى</div>
+            <div class="k-key" data-key="KeyM">ة</div>
+            <div class="k-key" data-key="Comma">و</div>
+            <div class="k-key" data-key="Period">ز</div>
+            <div class="k-key" data-key="Slash">ظ</div>
+            <div class="k-key" data-key="ShiftRight">Shift</div>
+        </div>
+        <div class="k-row">
+            <div class="k-key" data-key="Space"></div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Typing Levels - Type Master</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#ffcc00",
+        "background-dark": "#0f4c75",
+        "text-light": "#ffffff",
+        "button-text": "#0f4c75"
+      },
+      fontFamily: { display: ["Lexend", "sans-serif"] },
+    },
+  },
+}
+</script>
+<style>
+body { font-family: 'Lexend', sans-serif; }
+</style>
+</head>
+<body class="bg-background-dark">
+<div class="relative flex min-h-screen flex-col font-display overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-b-white/20 px-4 py-3 sticky top-0 z-50 bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center gap-4 text-text-light">
+<h2 class="text-text-light text-xl font-bold">Type Master</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-text-light hover:text-primary" href="index.html">Home</a>
+<a class="text-primary font-bold" href="#">Levels</a>
+<a class="text-text-light hover:text-primary" href="state.php">Stats</a>
+<a class="text-text-light hover:text-primary" href="about.html">About</a>
+</nav>
+</header>
+ <main class="px-4 py-10 flex flex-col items-center">
+  <!-- قائمة اللغة -->
+  <div style="margin-bottom: 20px;">
+  <select id="lang-select" 
+          class="bg-background-dark text-text-light border border-white/20 rounded-lg py-2 px-4 w-40 text-center hover:border-primary">
+    <option value="en">English</option>
+    <option value="ar">Arabic</option>
+  </select>
+</div>
+
+<script>
+const langSelect = document.getElementById('lang-select');
+
+// تحميل اللغة المخزنة إذا موجودة
+const savedLang = localStorage.getItem('typingLang');
+if(savedLang){
+    langSelect.value = savedLang;
+}
+
+// عند تغيير الاختيار
+langSelect.addEventListener('change', () => {
+    localStorage.setItem('typingLang', langSelect.value);
+});
+</script>
+
+
+  <!-- مراحل المستوى -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<div class="p-10 bg-white/5 rounded-xl border border-white/10 hover:shadow-2xl hover:-translate-y-1 transition-all">
+<h2 class="text-text-light text-xl font-bold">Beginner</h2>
+<p class="text-text-light/80 text-sm">Learn the basic finger positions and key layout.</p>
+<a href="beginner.php" class="mt-3 inline-block bg-primary text-button-text font-bold py-2 px-5 rounded-lg hover:bg-yellow-400 transition">Start</a>
+</div>
+<div class="p-10 bg-white/5 rounded-xl border border-white/10 hover:shadow-2xl hover:-translate-y-1 transition-all">
+<h2 class="text-text-light text-xl font-bold">Intermediate</h2>
+<p class="text-text-light/80 text-sm">Improve your typing speed and accuracy.</p>
+<a href="Intermediate.php" class="mt-3 inline-block bg-primary text-button-text font-bold py-2 px-5 rounded-lg hover:bg-yellow-400 transition">Start</a>
+</div>
+<div class="p-10 bg-white/5 rounded-xl border border-white/10 hover:shadow-2xl hover:-translate-y-1 transition-all">
+<h2 class="text-text-light text-xl font-bold">Advanced</h2>
+<p class="text-text-light/80 text-sm">Practice typing longer sentences and paragraphs.</p>
+<a href="Advanced.php" 
+   style="display:inline-block;margin-top:12px;background:#ffcc00;color:#0e4b66;
+          font-weight:bold;padding:8px 20px;border-radius:10px;
+          text-decoration:none;transition:0.3s;">
+  Start
+</a>
+</div>
+<div class="p-10 bg-white/5 rounded-xl border border-white/10 hover:shadow-2xl hover:-translate-y-1 transition-all">
+<h2 class="text-text-light text-xl font-bold">Programmer Mode</h2>
+<p class="text-text-light/80 text-sm">Focus on writing code faster and without mistakes.</p>
+<a href="Programmer.html" 
+   style="display:inline-block;margin-top:12px;background:#ffcc00;color:#0e4b66;
+          font-weight:bold;padding:8px 20px;border-radius:10px;
+          text-decoration:none;transition:0.3s;">
+  Start
+</a>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

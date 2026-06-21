@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Type Master - Programmer Mode</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0E4B66;
+      color: white;
+      min-height: 100vh;
+    }
+
+   
+    .header {
+      width: 100%;
+      border-bottom: 1px solid black;
+      padding: 1px 0;
+      background-color: #0E4B66;
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #f0d53b;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .nav-link {
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: 6px 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+
+    .nav-link:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    @media (max-width: 767px) {
+      .nav-link:not(.login) {
+        display: none;
+      }
+    }
+
+    /* ===== العنوان الرئيسي ===== */
+    .title {
+      font-size: 22px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 60px;
+      margin-bottom: 50px;
+      color: #fbf9f7;
+      background-color: #155d75;
+      border-radius: 50px;
+      padding: 10px 40px;
+      display: inline-block;
+      margin-left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* ===== المربعات (HTML + Python) ===== */
+    .cards-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 0 20px;
+    }
+
+    .card {
+      width: 450px;
+      height: 300px ;
+      background: #155d75;
+      border-radius: 20px;
+      padding: 50px 30px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      text-align: left;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 16px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .card h2 {
+      color: #f6f4eb;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      color: #e2e8f0;
+      font-size: 16px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 50px;
+      margin-top: 40px;
+      font-weight: bold;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      font-size: 19px;
+      background: #eab308;
+      color: #0f4a6e;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #f59e0b;
+    }
+
+    @media (max-width: 768px) {
+      .cards-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        min-width: 400px;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="header">
+    <div class="header-container">
+      <nav class="nav">
+        <div class="logo">Type Master</div>
+         <div class="nav-links">
+                    <a href="home.html" class="nav-link">home</a>
+                    <a href="level.html" class="nav-link">level</a>
+                    <a href="state.php" class="nav-link">state</a>
+                    <a href="about.html" class="nav-link">about</a>
+                    <a href="login.html" class="nav-link login">Login</a>
+                </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== المحتوى ===== -->
+  <main class="main">
+   <h1 class="title">Start with Your Favorite Language</h1>
+
+    <div class="cards-container">
+      <!-- HTML Card -->
+      <div class="card">
+        <h2>HTML</h2>
+        <p> Practice typing HTML code quickly and accurately to improve your coding speed</p>
+        <!--<button  class="btn">Start</button>-->
+        <a  href="programmerhtml.php" class="btn">Start</a>
+      </div>
+
+
+<!-- Python Card -->
+      <div class="card">
+        <h2>Python</h2>
+        <p>Train your typing speed with real Python code examples and syntax practice</p>
+          <a  href="programmrPython.php" class="btn">Start</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
